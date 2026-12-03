@@ -16,10 +16,9 @@ img {
 
 .images {
     display: flex;
-    justify-content: space-evenly;
-    width:100%;
+    justify-content: center;
+    width:40%;
     height:auto;
-    margin: 40px;
 }
 
 
