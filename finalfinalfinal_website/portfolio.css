@@ -14,6 +14,15 @@ img {
     margin: 40px;
 }
 
+.images {
+    display: flex;
+    justify-content: space-evenly;
+    width:100%;
+    height:auto;
+    margin: 40px;
+}
+
+
 .graphic_design {
     font-family: 'Arial Narrow', Arial, sans-serif;
     font-size: 30px;
@@ -35,4 +44,10 @@ img {
 .p:hover {
   color:white;
   background-color: hotpink;
+}
+
+.lace {
+  display:flex;
+  width:100%;
+  bottom:0;
 }
