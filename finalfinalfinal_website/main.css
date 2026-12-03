@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+    
+img {
+    max-width: 100%;
+}
+
+body {
+    margin: 0;
+    cursor: url('gem_cursor.png'), auto;
+}
+
+.image-container {
+  position: relative;
+  display: inline-block;
+}
+
+.lace {
+  position: absolute;
+  width:100%;
+  top:1200;
+}
+
+.overlay-text-one {
+    position: absolute;
+    width:1200px;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    color:black;
+    text-align: center;
+}
+
+.overlay-text-two {
+    position: absolute;
+    top: 40%;
+    left: 48%;
+    transform: translate(-50%, -50%);
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 80px;
+    color:aqua;
+    text-align: center;
+}
+
+.overlay-text-two:hover {
+  color:white;
+  background-color: hotpink;
+}
+
+.footer {
+    position: absolute;
+    display: flex;
+    justify-content: space-evenly;
+    width:100%;
+    height:auto;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+.email:hover {
+  color:white;
+  background-color: hotpink;
+}
+
+.instagram:hover {
+  color:white;
+  background-color: hotpink;
+}
+
+.linkedin:hover {
+  color:white;
+  background-color: hotpink;
+}
+
+a {
+  color: cyan;
+  text-decoration: none;
+}
+
+a:hover {
+  color: white;
+  text-decoration: none;
+}
+

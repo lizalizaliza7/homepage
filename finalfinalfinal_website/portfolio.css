@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+    
+img {
+    max-width: 100%;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-evenly;
+    width:100%;
+    height:auto;
+    margin: 40px;
+}
+
+.graphic_design {
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+.painting {
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+.styling {
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+.p:hover {
+  color:white;
+  background-color: hotpink;
+}
