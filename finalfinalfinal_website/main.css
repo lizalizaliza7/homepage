@@ -19,7 +19,7 @@ body {
 .lace {
   position: absolute;
   width:100%;
-  top:1000;
+  top:1200;
 }
 
 .overlay-text-one {
@@ -86,3 +86,11 @@ a:hover {
   text-decoration: none;
 }
 
+.special-link {
+  color:black
+}
+
+.special-link:hover {
+  color:white;
+  background-color: hotpink;
+}
