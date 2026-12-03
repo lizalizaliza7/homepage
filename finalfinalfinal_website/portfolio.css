@@ -9,6 +9,7 @@ img {
 body {
     margin:0;
     cursor: url('gem_cursor.png'), auto;
+    background-color: white;
 }
 
 .navigation {
@@ -90,3 +91,4 @@ body {
   bottom:0;
   margin:0;
 }
+

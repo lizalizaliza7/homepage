@@ -19,7 +19,7 @@ body {
 .lace {
   position: absolute;
   width:100%;
-  top:1200;
+  top:1220;
 }
 
 .overlay-text-one {
@@ -94,3 +94,259 @@ a:hover {
   color:white;
   background-color: hotpink;
 }
+
+.sparkle_one {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  top:10%;
+  left:9%;
+  animation:sparkle_one 5s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_one {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:2;
+    }
+}
+
+.sparkle_two {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  top:25%;
+  left:70%;
+  animation:sparkle_one 5s linear 2s infinite alternate backwards;
+}
+@keyframes sparkle_two {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:1.5;
+    }
+}
+
+.sparkle_three {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  top:47%;
+  left:33%;
+  animation:sparkle_one 5s linear 3s infinite alternate backwards;
+}
+@keyframes sparkle_three {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:1.5;
+    }
+}
+
+.sparkle_four {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  top:90%;
+  left:60%;
+  animation:sparkle_one 5s linear 4s infinite alternate backwards;
+}
+@keyframes sparkle_three {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:3;
+    }
+}
+
+.sparkle_five {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 5%;
+  left:60%;
+  animation:sparkle_one 5s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_five {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:1.5;
+    }
+}
+
+.sparkle_six {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 4%;
+  left:11%;
+  animation:sparkle_one 5s linear 2s infinite alternate backwards;
+}
+@keyframes sparkle_six {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:1.5;
+    }
+}
+
+.sparkle_seven {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 40%;
+  left:85%;
+  animation:sparkle_one 5s linear 3s infinite alternate backwards;
+}
+@keyframes sparkle_seven {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:1.5;
+    }
+}
+
+.sparkle_eight {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 48%;
+  left:7%;
+  animation:sparkle_one 5s linear 4s infinite alternate backwards;
+}
+@keyframes sparkle_eight {
+    0% {
+    opacity:1;
+    scale:0.5;
+    }
+    100% {
+    opacity:1;
+    scale:2;
+    }
+}
+
+.sparkle_nine {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 48%;
+  left:7%;
+  animation:sparkle_one 10s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_nine {
+    0% {
+    opacity:1;
+    scale:2.5;
+    }
+    100% {
+    opacity:1;
+    scale:3;
+    }
+}
+
+.sparkle_ten {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 52%;
+  left:83%;
+  animation:sparkle_one 7s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_ten {
+    0% {
+    opacity:1;
+    scale:2.5;
+    }
+    100% {
+    opacity:1;
+    scale:3;
+    }
+}
+
+.sparkle_eleven {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  bottom: 5%;
+  left:30%;
+  animation:sparkle_one 10s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_eleven {
+    0% {
+    opacity:1;
+    scale:2.5;
+    }
+    100% {
+    opacity:1;
+    scale:3;
+    }
+}
+
+.sparkle_twelve {
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  top:7%;
+  left:20%;
+  animation:sparkle_twelve 10s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_twelve {
+    0% {
+    opacity:1;
+    scale:0.2;
+    }
+    100% {
+    opacity:1;
+    scale:0.8;
+    }
+}
+
+.sparkle_thirteen{
+  position: absolute;
+  mix-blend-mode: screen;
+  width:10%;
+  top:25%;
+  left:50%;
+  animation:sparkle_thirteen 10s linear 0s infinite alternate backwards;
+}
+@keyframes sparkle_thirteen {
+    0% {
+    opacity:1;
+    scale:0.2;
+    }
+    100% {
+    opacity:1;
+    scale:0.8;
+    }
+}
+
+
+
+
+
+
+
+
+
