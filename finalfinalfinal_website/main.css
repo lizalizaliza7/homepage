@@ -13,13 +13,18 @@ body {
 
 .image-container {
   position: relative;
-  display: inline-block;
+}
+
+.wallpaper {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .lace {
   position: absolute;
-  width:100%;
-  top:1220;
+  max-width:100%;
+  top:30px;
 }
 
 .overlay-text-one {
