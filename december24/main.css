@@ -8,4 +8,6 @@ img {
 
 body {
     background-image: url(wallpaper_no_sparkles.png);
+    width:100vh;
+    margin:0;
 }
